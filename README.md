@@ -126,6 +126,11 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 - [Compliance, Privacy and Risk Jobs](../../../compliance-risk-jobs)
 - [Summer 2027 Finance and Law Internships](../../../summer-2027-internships-finance-law)
 - [California Finance Jobs](../../../california-finance-jobs)
+- [New York Law Jobs](../../../nyc-law-jobs)
+- [California Law Jobs](../../../california-law-jobs)
+- [Texas Law Jobs](../../../texas-law-jobs)
+- [Washington DC Law Jobs](../../../dc-law-jobs)
+- [Chicago Law Jobs](../../../chicago-law-jobs)
 
 ---
 Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs). Spotted a wrong tag? Open an issue.
