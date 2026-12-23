@@ -1,6 +1,6 @@
 # Texas Finance Jobs
 
-**109 open roles at 51 employers** · updated December 22, 2026
+**109 open roles at 51 employers** · updated December 23, 2026
 
 Every open finance role in Dallas, Houston and Austin: investment banking, energy finance, private equity, asset management and real estate.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Goldman Sachs (12), Ascension Search Partners (9), Texas Capital (7), Citigroup (7), Scotiabank (6), Houlihan Lokey (4), Dimensional Fund Advisors (4), Marcus & Millichap (4)
 
-**14 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs).
+**13 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs).
 
 **Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs).
 
@@ -43,7 +43,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | 2027 Investment Banking Summer Analyst, Power & Utilities | Houston | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
 | *Members only* | 2027 Investment Banking Summer Analyst, Energy | Houston | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
 | *Members only* | Associate, Equity (Multifamily) | Dallas | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
-| *Members only* | Senior Analyst, Private Equity Buyout | Austin | 1+ yr | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
+| Teacher Retirement System of Texas (via Growth Equity Interview Guide) | Senior Analyst, Private Equity Buyout | Austin | 1+ yr | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/teacher-retirement-system-of-texas-via-g-senior-analyst-private-equity-buyout-120d55f?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
 | Lower Middle-Market Private Equity Firm (via Charles Aris) | Vice President | Austin | 5+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/lower-middle-market-private-equity-firm-vice-president-c3d206d?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
 | [Ascension Search Partners](https://www.bellavego.com/firms/ascension-search-partners?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) | Chief Accounting Officer | Addison | 10+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/ascension-search-partners-chief-accounting-officer-2915e9e?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
 | [Ascension Search Partners](https://www.bellavego.com/firms/ascension-search-partners?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) | Director of Treasury - PE backed services company | Houston | 8+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/ascension-search-partners-director-of-treasury-pe-backed-services-company-50c4857?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
