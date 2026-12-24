@@ -1,6 +1,6 @@
 # Texas Finance Jobs
 
-**117 open roles at 55 employers** · updated December 23, 2026
+**117 open roles at 55 employers** · updated December 24, 2026
 
 Every open finance role in Dallas, Houston and Austin: investment banking, energy finance, private equity, asset management and real estate.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Goldman Sachs (12), Ascension Search Partners (9), Texas Capital (7), Citigroup (7), Scotiabank (6), Houlihan Lokey (4), Dimensional Fund Advisors (4), Marcus & Millichap (4)
 
-**22 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs).
+**14 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs).
 
 **Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
@@ -44,14 +44,14 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Associate - Industrial Acquisitions | Addison | 2+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=real-estate&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
 | *Members only* | Director of Asset Management - Multifamily & Student Housing Division | Addison | 8+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=real-estate&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
 | *Members only* | Parthenon - Strategy and Execution-Value Creation-Industrials and Consumer-Sr. Assoc.-Cons | Dallas | 2+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=private-equity&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
-| *Members only* | Investment Banking Associate / Oil & Gas | Houston | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=investment-banking&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
-| *Members only* | Portfolio Manager I - Specialty Credit | Dallas | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=asset-management&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
-| *Members only* | Portfolio Manager - TMT | Dallas | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=asset-management&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
-| *Members only* | Capital Asset Management Specialist | Dallas | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=asset-management&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
-| *Members only* | Real Estate Investment Intern | Austin | Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=real-estate&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
-| *Members only* | Associate, Equity (Multifamily) | Dallas | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=real-estate&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
-| *Members only* | 2027 Investment Banking Summer Analyst, Energy | Houston | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/investment-banking&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
-| *Members only* | 2027 Investment Banking Summer Analyst, Power & Utilities | Houston | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/investment-banking&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
+| [Houlihan Lokey](https://www.bellavego.com/firms/houlihan-lokey?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) | Investment Banking Associate / Oil & Gas | Houston | 2+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/houlihan-lokey-investment-banking-associate-oil-gas-03b6ba6?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
+| [Texas Capital](https://www.bellavego.com/firms/texas-capital?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) | Portfolio Manager I - Specialty Credit | Dallas | 3+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/texas-capital-portfolio-manager-i-specialty-credit-71874c6?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
+| [Texas Capital](https://www.bellavego.com/firms/texas-capital?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) | Portfolio Manager - TMT | Dallas | 5+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/texas-capital-portfolio-manager-tmt-1ee7a35?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
+| [Healthpeak](https://www.bellavego.com/firms/healthpeak?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) | Capital Asset Management Specialist | Dallas | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/healthpeak-capital-asset-management-specialist-5afd2cd?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
+| Outpost | Real Estate Investment Intern | Austin | Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/outpost-real-estate-investment-intern-7f12ee0?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
+| Bellwether Asset Management | Associate, Equity (Multifamily) | Dallas | 2+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/bellwether-asset-management-associate-equity-multifamily-0e721b9?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
+| [Scotiabank](https://www.bellavego.com/firms/scotiabank?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) | 2027 Investment Banking Summer Analyst, Energy | Houston | 2027 Summer Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/scotiabank-2027-investment-banking-summer-analyst-energy-dc8f1cc?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
+| [Scotiabank](https://www.bellavego.com/firms/scotiabank?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) | 2027 Investment Banking Summer Analyst, Power & Utilities | Houston | 2027 Summer Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/scotiabank-2027-investment-banking-summer-analyst-power-utilities-8efa30d?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
 | Teacher Retirement System of Texas (via Growth Equity Interview Guide) | Senior Analyst, Private Equity Buyout | Austin | 1+ yr | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/teacher-retirement-system-of-texas-via-g-senior-analyst-private-equity-buyout-120d55f?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
 | Lower Middle-Market Private Equity Firm (via Charles Aris) | Vice President | Austin | 5+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/lower-middle-market-private-equity-firm-vice-president-c3d206d?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
 | [Ascension Search Partners](https://www.bellavego.com/firms/ascension-search-partners?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) | Chief Accounting Officer | Addison | 10+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/ascension-search-partners-chief-accounting-officer-2915e9e?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs) |
@@ -150,7 +150,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
