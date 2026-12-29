@@ -2,7 +2,7 @@
 
 Finance roles in Dallas, Houston and Austin: investment banking, energy finance, private equity, asset management and real estate.
 
-**142 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 28, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-search).
+**142 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-search).
 
 Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (25)](#first-jobs-0-2-years-25) · [Internships and summer programs (45)](#internships-and-summer-programs-45) · [2-5 years (51)](#2-5-years-51) · [6+ years and senior titles (21)](#6-years-and-senior-titles-21)
 
