@@ -4,7 +4,7 @@ Finance roles in Dallas, Houston and Austin: investment banking, energy finance,
 
 **141 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-search).
 
-Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (25)](#first-jobs-0-2-years-25) · [Internships and summer programs (45)](#internships-and-summer-programs-45) · [2-5 years (50)](#2-5-years-50) · [6+ years and senior titles (21)](#6-years-and-senior-titles-21)
+Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (25)](#first-jobs-0-2-years-25) · [Internships and summer programs (45)](#internships-and-summer-programs-45) · [2-5 years (50)](#2-5-years-50) · [6+ years and senior titles (21)](#6-years-and-senior-titles-21) · [New in the last 3 days (3)](#new-in-the-last-3-days-3)
 
 **Closing in the next 14 days (2 jobs)**
 
@@ -20,11 +20,11 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (25
 - [Investment Analyst - Summer 2027 Internship](https://www.bellavego.com/jobs/beal-bank-investment-analyst-summer-2027-internship-06a4ed2?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Beal Bank · Plano, TX · posted Dec 19
 - [2028 Investment Banking Summer Analyst - Energy & Infrastructure (Houston)](https://www.bellavego.com/jobs/cibc-2028-investment-banking-summer-analyst-energy-infrastructure-houston-6aa7c88?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · CIBC · Houston, TX · posted Dec 18
 
-**Every job on this list is free today.** Members see the next ones 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-new). 7-day trial, card needed, then $17 a month.
+**Members can open 3 newer jobs now** (internships and summer programs: 1; 2-5 years: 2), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-3). 7-day trial, card needed, then $17 a month.
 
 **Closest lists:** [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
-**151 open postings from 73 employers on our board** (141 different jobs; some are posted once per office).
+**154 open postings from 74 employers on our board** (144 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Goldman Sachs (10), Texas Capital (7), Citigroup (6), National Life Group (6), Scotiabank (6), Dimensional Fund Advisors (5). 51 postings state pay and 8 state a closing date.
 
@@ -202,6 +202,16 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Macquarie](https://www.bellavego.com/firms/macquarie?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.firm) | [Senior Vice President (Director), Infrastructure and Energy, Midstream M&A](https://www.bellavego.com/jobs/macquarie-senior-vice-president-director-infrastructure-and-energy-midstream-m-a-228c70a?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.role) | Houston, TX | 9+ yrs |  | Dec 7 | [Apply](https://www.bellavego.com/jobs/macquarie-senior-vice-president-director-infrastructure-and-energy-midstream-m-a-228c70a?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.apply) |
 | [EisnerAmper](https://www.bellavego.com/firms/eisneramper?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.firm) | [Managing Director - Bankruptcy and Restructuring](https://www.bellavego.com/jobs/eisneramper-managing-director-bankruptcy-and-restructuring-99710f0?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.role) | Houston, TX | 12+ yrs |  | Dec 3 | [Apply](https://www.bellavego.com/jobs/eisneramper-managing-director-bankruptcy-and-restructuring-99710f0?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.apply) |
 | Creative Financial Staffing | [Assistant Controller - Family Office](https://www.bellavego.com/jobs/creative-financial-staffing-via-creative-assistant-controller-family-office-4583fe3?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.role) | Houston, TX | 7+ yrs | $120K-$140K | Nov 30 | [Apply](https://www.bellavego.com/jobs/creative-financial-staffing-via-creative-assistant-controller-family-office-4583fe3?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.apply) |
+
+## New in the last 3 days (3)
+
+These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+
+| Role | Location | Level | Link |
+|---|---|---|---|
+| Summer Analyst (2028) - Investment Team | Dallas, TX | Summer 2028 | [Opens Dec 31](https://www.bellavego.com/internships/2028-summer?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=d483387&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked-trial) |
+| Senior Associate (2027) - Investment Team | Dallas, TX | 5+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/private-credit?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=02295b0&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked-trial) |
+| Associate (2027) - Investment Team | Dallas, TX | 3+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/private-credit?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=58fc314&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked-trial) |
 
 ## How to read this list
 
