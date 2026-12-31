@@ -2,28 +2,26 @@
 
 Finance roles in Dallas, Houston and Austin: investment banking, energy finance, private equity, asset management and real estate.
 
-**144 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-search).
+**144 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (25)](#first-jobs-0-2-years-25) · [Internships and summer programs (46)](#internships-and-summer-programs-46) · [2-5 years (52)](#2-5-years-52) · [6+ years and senior titles (21)](#6-years-and-senior-titles-21) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 2 newest roles here now ([titles](#new-in-the-last-3-days-2)).
 
 **Closing in the next 14 days (3 jobs)**
 
-- **Dec 31** · [2028 Capital Markets, Real Estate Capital Partners Summer Analyst](https://www.bellavego.com/jobs/rbc-capital-markets-2028-capital-markets-real-estate-capital-partners-summer-analyst-005fecb?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-closing) · RBC Capital Markets · Dallas, TX
-- **Jan 9** · [Brokerage Summer 2027 Internship - Houston, TX](https://www.bellavego.com/jobs/jll-brokerage-summer-2027-internship-houston-tx-1dd6e8d?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-closing) · JLL · Houston, TX
-- **Jan 11** · [US Trader Opportunity](https://www.bellavego.com/jobs/trafigura-us-trader-opportunity-c5c7bf1?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-closing) · Trafigura · Houston, TX
+- **Dec 31** · [2028 Capital Markets, Real Estate Capital Partners Summer Analyst](https://www.bellavego.com/jobs/rbc-capital-markets-2028-capital-markets-real-estate-capital-partners-summer-analyst-005fecb?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-closing) · RBC Capital Markets · Dallas, TX · Summer 2028
+- **Jan 9** · [Brokerage Summer 2027 Internship - Houston, TX](https://www.bellavego.com/jobs/jll-brokerage-summer-2027-internship-houston-tx-1dd6e8d?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-closing) · JLL · Houston, TX · Summer 2027
+- **Jan 11** · [US Trader Opportunity](https://www.bellavego.com/jobs/trafigura-us-trader-opportunity-c5c7bf1?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-closing) · Trafigura · Houston, TX · 1+ yr
 - [More closing dates](#more-closing-dates)
 
-**Newest free jobs**
+Jump to: [First jobs, 0-2 years (25)](#first-jobs-0-2-years-25) · [Internships and summer programs (46)](#internships-and-summer-programs-46) · [2-5 years (52)](#2-5-years-52) · [6+ years and senior titles (21)](#6-years-and-senior-titles-21) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
-- [Summer Analyst (2028) - Investment Team](https://www.bellavego.com/jobs/capital-southwest-summer-analyst-2028-investment-team-d483387?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Capital Southwest · Dallas, TX · posted Dec 28
-- [NA Power & Gas Research Internship](https://www.bellavego.com/jobs/engelhart-na-power-gas-research-internship-c40f4f5?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Engelhart · Houston, TX · posted Dec 23
-- [Real Estate Investment Intern](https://www.bellavego.com/jobs/outpost-real-estate-investment-intern-7f12ee0?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Outpost · Austin, TX · posted Dec 21
-- [2027 Investment Banking Summer Analyst, Energy](https://www.bellavego.com/jobs/scotiabank-2027-investment-banking-summer-analyst-energy-dc8f1cc?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Scotiabank · Houston, TX · posted Dec 21
-- [Investment Analyst - Summer 2027 Internship](https://www.bellavego.com/jobs/beal-bank-investment-analyst-summer-2027-internship-06a4ed2?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Beal Bank · Plano, TX · posted Dec 19
+**Recent free jobs**
 
-**A free account opens 2 newer jobs now** (first jobs, 0-2 years: 1; 6+ years and senior titles: 1), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-2). Sign in with Google, no card.
+- [Senior Associate (2027) - Investment Team](https://www.bellavego.com/jobs/capital-southwest-senior-associate-2027-investment-team-02295b0?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Capital Southwest · Dallas, TX · 5+ yrs · posted Dec 28
+- [Analyst (Leveraged Finance)](https://www.bellavego.com/jobs/barrow-hanley-analyst-leveraged-finance-96ee34a?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Barrow Hanley · Dallas, TX · 2+ yrs · posted Dec 24
+- [NA Power & Gas Research Internship](https://www.bellavego.com/jobs/engelhart-na-power-gas-research-internship-c40f4f5?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Engelhart · Houston, TX · Internship · posted Dec 23
+- [Analyst](https://www.bellavego.com/jobs/transwestern-analyst-281c311?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Transwestern · Dallas, TX · 0-2 yrs (est.) · posted Dec 18
+- [Researcher (Fixed Income)](https://www.bellavego.com/jobs/dimensional-fund-advisors-researcher-fixed-income-e0c67f7?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Dimensional Fund Advisors · Austin, TX · 0-2 yrs (est.) · posted Dec 16
 
 **Closest lists:** [Summer 2027 Finance Internships in Texas](https://github.com/bellavego/summer-2027-finance-internships-texas) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
@@ -31,7 +29,7 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (25
 
 **Employers with the most open roles:** Goldman Sachs (10), Texas Capital (7), Citigroup (6), National Life Group (6), Scotiabank (6), Dimensional Fund Advisors (5). 52 postings state pay and 9 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/texas-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/texas-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -249,4 +247,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/texas-finance-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/texas-finance-jobs/issues/new).
