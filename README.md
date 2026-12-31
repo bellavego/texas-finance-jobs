@@ -4,6 +4,8 @@ Finance roles in Dallas, Houston and Austin: investment banking, energy finance,
 
 **141 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-search).
 
+**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+
 Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (25)](#first-jobs-0-2-years-25) · [Internships and summer programs (45)](#internships-and-summer-programs-45) · [2-5 years (50)](#2-5-years-50) · [6+ years and senior titles (21)](#6-years-and-senior-titles-21) · [New in the last 3 days (5)](#new-in-the-last-3-days-5)
 
 **Closing in the next 14 days (3 jobs)**
@@ -21,9 +23,9 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (25
 - [Investment Analyst - Summer 2027 Internship](https://www.bellavego.com/jobs/beal-bank-investment-analyst-summer-2027-internship-06a4ed2?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Beal Bank · Plano, TX · posted Dec 19
 - [2028 Investment Banking Summer Analyst - Energy & Infrastructure (Houston)](https://www.bellavego.com/jobs/cibc-2028-investment-banking-summer-analyst-energy-infrastructure-houston-6aa7c88?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · CIBC · Houston, TX · posted Dec 18
 
-**Members can open 5 newer jobs now** (first jobs, 0-2 years: 1; internships and summer programs: 1; 2-5 years: 2; 6+ years and senior titles: 1), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-5). 7-day trial, card needed, then $17 a month.
+**A free account opens 5 newer jobs now** (first jobs, 0-2 years: 1; internships and summer programs: 1; 2-5 years: 2; 6+ years and senior titles: 1), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-5). Sign in with Google, no card.
 
-**Closest lists:** [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
+**Closest lists:** [Summer 2027 Finance Internships in Texas](https://github.com/bellavego/summer-2027-finance-internships-texas) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
 **156 open postings from 75 employers on our board** (146 different jobs; some are posted once per office).
 
@@ -206,15 +208,15 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## New in the last 3 days (5)
 
-These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.new-trial) with a Google account, no card.
 
 | Role | Location | Level | Link |
 |---|---|---|---|
-| Commodities Quant Analyst | Houston, TX | 0-2 yrs (est.) | [Opens Jan 1](https://www.bellavego.com/finance/entry-level/sales-trading?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=c518ef6&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked-trial) |
-| Summer Analyst (2028) - Investment Team | Dallas, TX | Summer 2028 | [Opens Dec 31](https://www.bellavego.com/internships/2028-summer?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=d483387&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked-trial) |
-| Senior Associate (2027) - Investment Team | Dallas, TX | 5+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/private-credit?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=02295b0&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked-trial) |
-| Associate (2027) - Investment Team | Dallas, TX | 3+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/private-credit?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=58fc314&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked-trial) |
-| Sr Portfolio Manager - Healthcare | Dallas, TX | 8+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=3eee497&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked-trial) |
+| Commodities Quant Analyst | Houston, TX | 0-2 yrs (est.) | [Opens Jan 1](https://www.bellavego.com/finance/entry-level/sales-trading?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=c518ef6&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked-trial) |
+| Summer Analyst (2028) - Investment Team | Dallas, TX | Summer 2028 | [Opens Dec 31](https://www.bellavego.com/internships/2028-summer?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=d483387&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked-trial) |
+| Senior Associate (2027) - Investment Team | Dallas, TX | 5+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/private-credit?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=02295b0&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked-trial) |
+| Associate (2027) - Investment Team | Dallas, TX | 3+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/private-credit?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=58fc314&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked-trial) |
+| Sr Portfolio Manager - Healthcare | Dallas, TX | 8+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3eee497&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked-trial) |
 
 ## How to read this list
 
@@ -228,7 +230,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.answers).
 
-Membership adds the newest roles and up to two emails a day with roles that fit you: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.trial) with a Google account, no card.
 
 ## Related lists
 
