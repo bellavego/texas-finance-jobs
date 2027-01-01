@@ -2,7 +2,7 @@
 
 Finance roles in Dallas, Houston and Austin: investment banking, energy finance, private equity, asset management and real estate.
 
-**195 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-search).
+**195 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/texas?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 12 newest roles here now ([titles](#new-in-the-last-3-days-12)).
 
@@ -25,12 +25,6 @@ Jump to: [First jobs, 0-2 years (35)](#first-jobs-0-2-years-35) · [Internships 
 - [Analyst (Leveraged Finance)](https://www.bellavego.com/jobs/barrow-hanley-analyst-leveraged-finance-96ee34a?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Barrow Hanley · Dallas, TX · 2+ yrs · posted Dec 24
 
 **Closest lists:** [Summer 2027 Finance Internships in Texas](https://github.com/bellavego/summer-2027-finance-internships-texas) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
-
-**217 open postings from 101 employers on our board** (207 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Goldman Sachs (11), Texas Capital (7), Citigroup (6), National Life Group (6), Scotiabank (6), Dimensional Fund Advisors (5). 60 postings state pay and 8 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/texas-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -275,6 +269,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Trust Specialist | TX | 3+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/wealth-management?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=dee4567&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked-trial) |
 | Asset & Wealth Management, Private Wealth Management, Partner Office Planning, Advisor, Associate | Dallas, TX | 10+ yrs (est.) | [Opens Jan 3](https://www.bellavego.com/finance/experienced/wealth-management?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=0d5bde9&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked-trial) |
 | Sr Portfolio Manager - Healthcare | Dallas, TX | 8+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3eee497&utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.locked-trial) |
+
+## This list in numbers
+
+**217 open postings from 101 employers on our board** (207 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Goldman Sachs (11), Texas Capital (7), Citigroup (6), National Life Group (6), Scotiabank (6), Dimensional Fund Advisors (5). 60 postings state pay and 8 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/texas-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
