@@ -12,7 +12,9 @@ Finance roles in Dallas, Houston and Austin: investment banking, energy finance,
 - [Financial Solutions Advisor - Participant Services (Series 7 required)](https://www.bellavego.com/jobs/bank-of-america-financial-solutions-advisor-participant-services-series-7-required-76ade2e?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Bank of America · Fort Worth, TX · 0-2 yrs (est.) · posted Dec 29
 - [NA Power & Gas Research Internship](https://www.bellavego.com/jobs/engelhart-na-power-gas-research-internship-c40f4f5?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Engelhart · Houston, TX · Internship · posted Dec 23
 - [Trust Specialist](https://www.bellavego.com/jobs/nuveen-trust-specialist-dee4567?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Nuveen · TX · 3+ yrs · $107K a year · posted Dec 29
-- [Senior Associate (2027) - Investment Team](https://www.bellavego.com/jobs/capital-southwest-senior-associate-2027-investment-team-02295b0?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Capital Southwest · Dallas, TX · 5+ yrs · posted Dec 28
+- [Associate (2027) - Investment Team](https://www.bellavego.com/jobs/capital-southwest-associate-2027-investment-team-58fc314?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.top-free) · Capital Southwest · Dallas, TX · 3+ yrs · posted Dec 28
+
+**In college?** Class of 2029: [summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships). Class of 2028: [summer 2027 internships](https://github.com/bellavego/summer-2027-finance-internships-texas). Class of 2027: [first jobs](https://github.com/bellavego/finance-new-grad-2027).
 
 **Closing in the next 14 days (3 jobs)**
 
@@ -309,6 +311,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.sheet)).
+- [Finance interview questions](https://github.com/bellavego/finance-interview-questions): practice questions with worked answers, by topic.
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=texas-finance-jobs&utm_content=texas-finance-jobs.answers).
 
